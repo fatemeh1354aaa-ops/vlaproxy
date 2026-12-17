@@ -1,0 +1,1 @@
+# Put only HTTP proxies you own or are authorized to test, one per line.\n# Format: host:port\n
